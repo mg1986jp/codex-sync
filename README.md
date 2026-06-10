@@ -90,6 +90,7 @@ codex
 ## このリポジトリに含まれるファイル
 
 - **config.toml** - approval_policy、sandbox_mode、network_access、MCP Puppeteer設定
+  > Codex CLIがマシン固有の設定（`[projects]`のtrust_level、`[notice]`、`[tui]`等）をconfig.tomlに自動追記するため、`git status`に常に差分が表示されます。これは正常な状態であり、コミットする必要はありません。config.tomlの変更をコミットしたい場合は `git add -p config.toml` で必要なhunkだけをステージングしてください。
 - **rules/default.rules** - コマンド実行ポリシー（危険なコマンドをブロック）
 - **AGENTS.md** - Codexへの指示（開発方針、Git規約等）
 - **.gitignore** - 個人データ（認証情報、セッション履歴等）を除外
